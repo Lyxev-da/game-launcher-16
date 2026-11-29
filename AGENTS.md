@@ -28,3 +28,4 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+- src/game holds the imported game as-is with @ts-nocheck; it was written for looser TS settings than this template.
